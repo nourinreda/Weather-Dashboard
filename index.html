@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Weather App</title>
+</head>
+<body>
+
+
+    <div class="header">
+
+        <div id="location">
+            <i class="fa-solid fa-location-dot"></i>
+            <div class="location-display">
+
+            </div>
+        </div>
+
+        <div class="add-to-fav">
+            <i class="fa-regular fa-star" id="favStar" title="Add to fav"></i>
+        </div>
+
+        <div id="search-container">
+            <input type="text" id="city-input" placeholder="Enter city name">
+            <ul id="suggestions-list"></ul>
+            <button id="search-btn">Search</button>
+        </div>
+
+        <div id="buttons-container">
+            <button id="forecast-btn" class="active">Forecast</button>
+            <button id="air-btn" class="in-active">Air Quality</button>
+        </div>
+        
+    </div>
+
+    <div class="container">
+        <div class="container-body">
+
+            <div class="a-size-left">
+                
+                <div class="a-size-left-top">
+                    <div class="days-container">
+                        <p id="today">Today</p>
+                        <p id="tomorrow">Tomorrow</p>
+                        <p id="next-five-days">Next 5 Days</p>
+                    </div>
+
+                    <div class="weather-container">
+
+                        <div class="today-card"></div>
+
+                        <div class="forecast-days"></div>
+
+                    </div>
+                    
+                </div>
+
+
+
+
+                <div class="a-size-left-bottom">
+
+                    <div class="other-cities">   
+                        <h2>Other Large Cities</h2>
+                    </div>
+
+
+                    
+                    <div id="rain-section">
+                        <h2>Chance of rain</h2>
+                        <div class="rain-chance">
+                            <div class="rain-container">
+                                <div class="rain-container-text">
+                                    <p>Rainy</p>
+                                    <p>Sunny</p>
+                                    <p>Heavy</p>
+                                </div>
+                    
+                                <div class="rain-container-border">
+                                    <div class="rain-grid">
+                                        <div></div>
+                                        <div></div>
+                                        <div></div>
+                                    </div>
+                    
+                                    <div class="rainPercentage">
+                    
+                                    </div>
+                                </div>
+                    
+                            </div>
+                        </div>
+                    </div>
+                    
+                
+                
+                
+                </div>
+                
+                
+            
+            
+            
+            </div>
+
+
+
+
+            <div class="a-size-right">
+                <h2>Favouries</h2>
+
+                <div id="fav-cities">
+
+                </div>
+            </div>
+            
+        </div>
+
+
+    </div>
+    
+
+
+    <script src="js/api.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/storage.js" defer></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>

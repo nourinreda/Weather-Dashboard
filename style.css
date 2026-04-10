@@ -1,0 +1,445 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #101014; 
+    color: #ccc;
+}
+.container{
+    width: 95%;
+    margin: auto;
+    /* border: 1px solid #333; */
+    padding: 25px;
+}
+.header{
+    display: flex;
+    align-items: center;
+    color: white;
+    padding: 20px;
+    height: 70px;
+    text-align: center;
+}
+
+#location{
+    width: 20%;
+    display: flex;
+    justify-content: center;
+}
+#location-name{
+    font-size: 17px;
+    margin-left: 5px;
+}
+
+.add-to-fav{
+    width: 10%;
+    text-align-last: left;
+}
+
+.add-to-fav i{
+    font-size: 20px;
+    
+}
+
+.add-to-fav i:hover{
+    cursor: pointer;
+    
+}
+
+#search-container{
+    width: 40%;
+}
+#suggestions-list{
+    list-style: none;
+    background-color: #222;
+    padding: 0;
+    margin: 0;
+    margin-top: 5px;
+    margin-left: 100px;
+    position: absolute;
+    width: 20%;
+    border-radius: 7px;
+}
+#suggestions-list li{
+    padding: 10px;
+    cursor: pointer;
+}
+
+#suggestions-list li:hover{
+    background-color: #333;
+}
+
+
+#buttons-container{
+    width: 30%;
+}
+
+.header::after{
+    content: "";
+    display: block;
+    clear: both;
+}
+
+#city-input, #search-btn{
+    padding: 5px 10px;
+    height: 30px;
+    border: none;
+    border-radius: 10px;
+    background-color: #333;
+    color: #ccc;
+    font-size: 16px;
+    
+}
+#city-input{
+    width: 70%;
+    margin-right: 10px;
+}
+#city-input:focus{
+    outline: 2px solid #555;
+}
+
+
+#search-btn{
+    cursor: pointer;
+}
+
+#forecast-btn, #air-btn{
+    padding: 5px 10px;
+    height: 30px;
+    border: none;
+    border-radius: 10px;
+    background-color: #333;
+    color: #ccc;
+    font-size: 16px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.active{
+    background-color: #555;
+}
+
+.in-active{
+    opacity: 0.5;
+}
+
+/* -------------------------------------------------------------------- */
+
+.a-size-left{
+    width: 70%;
+    float: left;
+    /* border: 1px solid red; */
+    margin-right: 2.5%;
+
+}
+
+.a-size-right{
+    width: 27.5%;
+    float: right;
+    /* border: 1px solid green; */
+}
+
+.container-body::after{
+    content: "";
+    display: block;
+    clear: both;
+}
+
+#today, #tomorrow, #next-five-days{
+    display: inline-block;
+    margin-right: 25px;
+
+}
+/* ------------------ */
+
+.weather-container{
+    width: 100%;
+    /* border: 1px solid blue; */
+    padding: 25px 0px;
+}
+
+.today-card{
+    width: 33%;
+    min-height: 275px;
+    border: 1px solid burlywood;
+    color: #333;
+    padding: 10px;
+    border-radius: 25px;
+    background-color: #bbd8ec;
+    float: left;
+    margin-right: calc((100% - 90%) / 6);
+}
+.today-card-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.today-name, .today-time{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.today-card-header{
+    background-color: #adcade;
+}
+
+.today-card-body{
+    padding-top: 15px;
+}
+.today-temp-icon{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.today-temp{
+    font-size: 50px;
+    font-weight: bold;
+}
+
+
+.today-temp-description{
+    margin-top: 10px;
+}
+.today-temp-description-left{
+    float: left;
+    font-size: 16px;
+}
+
+.today-temp-description-right{
+    float: right;
+    font-size: 16px;
+}
+
+.today-temp-description::after{
+    content: "";
+    display: block;
+    clear: both;
+
+}
+
+.today-temp-description-left p, .today-temp-description-right p{
+    padding-top: 7px;
+    font-weight: bold;
+}
+
+.text{
+    color: #435b6b;
+}
+/* --------------------------- */
+
+.rem-days{
+    width: 9.5%;
+    min-height: 275px;
+    float: left;
+    background-color: #1b1a1d;
+    color: #ccc;
+    border-radius: 25px;
+    text-align: center;
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-right: calc((100% - 90%) / 6);
+}
+
+
+.rem-days:last-child {
+    margin-right: 0;
+}
+
+.weather-container::after{
+    content: "";
+    display: block;
+    clear: both;
+
+}
+
+.rem-day-name{
+    font-size: 18px;
+    font-weight: bold;
+}
+.rem-day-icon img{
+    
+}
+.rem-day-temp{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.rem-day-name::after{
+    content: "";
+    display: block;
+    width: 70%;
+    height: 2px;
+    background-color: #333;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+/* other Cities */
+.a-size-left-bottom{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 100%;
+    /* border: 1px solid red; */
+    padding: 25px 0px;
+    
+}
+.other-cities{
+    width: 45%;
+    /* border: 1px solid #333; */
+    margin-right: 5%;
+}
+.city-card{
+    display: flex ;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #1b1a1d;
+    width: 80%;
+    margin: 15px auto;
+    padding: 15px;
+    border-radius: 25px;
+}
+
+.city-card:hover{
+    cursor: pointer;
+}
+.other-capital{
+    color: #3e3e3e;
+}
+.other-city{
+    margin-top: 5px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.other-city-weather-condition{
+    font-weight: bold;
+}
+
+
+
+.city-card-left, .city-card-right{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+}
+.other-city-icon{
+    align-self: flex-end;
+}
+.other-city-temp{
+    font-size: 30px;
+    font-weight: bold;
+    align-self: flex-end;
+    margin-right: 25px;
+
+}
+
+.city-card-right{
+    width: 100%;
+    justify-content: center;
+}
+
+
+#rain-section{
+    width: 45%;
+    /* border: 1px solid #333; */
+    margin-left: 5%;
+
+}
+.rain-chance{
+    height: 200px;
+    padding: 25px;
+}
+
+.rain-container{
+    /* background-color: red; */
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+
+}
+
+.rain-container-text{
+    width: 15%;
+    margin-right: 5%;
+}
+
+
+.rain-container-border{
+    width: 80%;
+    display: flex; 
+    align-items: flex-end; 
+    position: relative;
+    justify-content: space-between;
+}
+.rain-grid{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+.rain-container-text p{
+    height: calc(100%/3);
+    font-size: 14px;
+
+}
+
+.rain-grid div{
+    height: calc(100%/3);
+}
+.rain-grid div:first-child{
+    border-top: 1px dashed #333;
+    border-bottom: 1px dashed #333;
+}
+
+.rain-grid div:last-child{
+    border-top: 1px dashed #333;
+}
+
+.rainPercentage{
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    z-index: 2;
+}
+
+
+.bar{
+    position: relative;
+    z-index: 2;
+    width: 10px;
+    border-radius: 20px;
+    background-color: #cde7ff;
+    display: flex;
+    justify-content: center;
+}
+
+.bar span{
+    position: absolute;
+    bottom: -25px;
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+}
+
+
+/* Fav */
+
+.a-size-right{
+    /* border: 1px solid red; */
+}
+
+#fav-cities{
+    height: 550px;
+    overflow: scroll;
+}
